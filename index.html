@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Expense Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Family Expense Tracker</h1>
+    <div class="salary-section">
+      <label for="total-salary">Monthly Total Salary:</label>
+      <input type="number" id="total-salary" placeholder="Enter total salary">
+      <button id="set-salary">Set Salary</button>
+    </div>
+    <div class="expenses-section">
+      <h2>Daily Expenses</h2>
+      <div class="member">
+        <label for="expense1">Dad</label>
+        <input type="number" id="expense1" placeholder="0">
+      </div>
+      <div class="member">
+        <label for="expense2">Mom</label>
+        <input type="number" id="expense2" placeholder="0">
+      </div>
+      <div class="member">
+        <label for="expense3">Kay</label>
+        <input type="number" id="expense3" placeholder="0">
+      </div>
+      <div class="member">
+        <label for="expense4">Deu</label>
+        <input type="number" id="expense4" placeholder="0">
+      </div>
+      <button id="submit-expenses">Submit Daily Expenses</button>
+    </div>
+    <div class="remaining-section">
+      <h2>Remaining Salary: <span id="remaining">0</span></h2>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
